@@ -1,61 +1,74 @@
-<!DOCTYPE html>
-<html>
-<head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Foundation Intro</title>
-	<link rel="stylesheet" href="css/foundation.css">
-</head>
-<body>
-    <div class="off-canvas-wrapper">
-        <!-- Your menu or Off-canvas content goes here -->
-        <div class="off-canvas position-left" id="offCanvas" data-off-canvas>
-            <!-- Close button -->
-            <button class="close-button" aria-label="Close menu" type="button" data-close>
-                <span aria-hidden="true">&times;</span>
-            </button>
-
-            <!-- Menu -->
-            <ul class="vertical menu">
-                <li><a href="#">Foundation</a></li>
-                <li><a href="#">Dot</a></li>
-                <li><a href="#">ZURB</a></li>
-                <li><a href="#">Com</a></li>
-                <li><a href="#">Slash</a></li>
-                <li><a href="#">Sites</a></li>
-            </ul>
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kaden Stewart</title>
+        <!-- Foundation CDN -->
+        <link rel="stylesheet" href="css/foundation.min.css">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+            <!-- Top Bar Navigation -->
+        <div class="top-bar">
+         <div class="top-bar-left">
+               <ul class="dropdown menu" data-dropdown-menu>
+                 <li class="menu-text">Kaden Stewart</li>
+                 <li><a href="index.html">Home</a></li>
+                 <li><a href="projects.html">Projects</a></li>
+                 <li><a href="resume.html">Resume</a></li>
+                 <li><a href="fun.html">Fun Stuff</a></li>
+           </ul>
+         </div>
         </div>
-        <!-- Your page content lives here -->
-        <div class="off-canvas-content" data-off-canvas-content>
-            <!-- main content within a `grid-container` -->
-            <div class="grid-container">
-                <!-- `grid-x` represents a row -->
-                <div class="grid-x grid-padding-x">
-                    <div class="cell small-6 large-4" style="background-color: #ADD8E6;">Small 6 / Large 4</div>
-                    <div class="cell small-6 large-8" style="background-color: #90EE90;">Small 6 / Large 8</div>
-                </div>
-                
-                <div class="grid-x grid-padding-x">
-                    <div class="cell large-auto" style="background-color: #ADD8E6;">One</div>
-                    <div class="cell large-auto" style="background-color: #90EE90;">Two</div>
-                    <div class="cell large-auto" style="background-color: #ADD8E6;">Three</div>
-                    <div class="cell large-auto" style="background-color: #90EE90;">Four</div>
-                    <div class="cell large-auto" style="background-color: #ADD8E6;">Five</div>
-                </div>
-                
-                <div class="grid-x grid-padding-x">
-                    <button type="button" class="cell large-auto button" data-toggle="offCanvas">Open Menu</button>
+
+
+        <main class="grid-container">
+            <section class="grid-x grid-margin-x align-center">
+            <div class="cell small-12 medium-4 text-center">
+            <!-- Replace with your resized headshot -->
+                <img src="images/headshot.jfif" alt="Headshot" class="headshot" width="500" height="500">
+            </div>
+
+
+            <div class="cell small-12 medium-8">
+            <h1>Kaden Stewart</h1>
+            <p class="lead">I'm a <strong>Computer Science</strong> major. My goals after college include entering software engineering roles, IT Technologies, and Game Development.</p>
+
+
+            <h2>Quick Facts</h2>
+            <ul>
+                <li>Major: Computer Science</li>
+                <li>Graduation: May 2026</li>
+                <li>Interests: Web development, ITS, Game Development</li>
+            </ul>
+
+
+            <p>Navigate to the <a href="projects.html">Projects</a> page to see work samples, check out my <a href="resume.html">Resume</a>, or learn something quirky about me on the <a href="fun.html">Fun Stuff</a> page.</p>
+            </div>
+            </section>
+
+
+         <hr>
+
+
+        </main>
+
+
+        <footer class="grid-container">
+            <div class="grid-x">
+                <div class="cell small-12 text-center">
+                    <p>&copy; <span id="year"></span> Kaden Stewart — Built with Foundation.</p>
                 </div>
             </div>
-        </div>
-    </div>
+        </footer>
 
-    <!-- include before closing <body> tag -->
-    <script src="js/vendor/jquery.js"></script>
-    <script src="js/vendor/what-input.js"></script>
-    <script src="js/vendor/foundation.js"></script>
-    <script type="application/javascript">
-        $(document).foundation();
-    </script>
-</body>
+
+        <script>
+         document.getElementById('year').textContent = new Date().getFullYear();
+        </script>
+        <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/foundation-sites@6.7.5/dist/js/foundation.min.js"></script>
+        <script>$(document).foundation();</script>
+    </body>
 </html>
